@@ -1,25 +1,25 @@
 class Cohors < Formula
   desc "Every git repo you own on one screen: terminal dashboard, CLI and MCP server"
   homepage "https://github.com/rushirb2001/cohors"
-  version "0.9.10"
+  version "0.9.11"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/rushirb2001/cohors/releases/download/v0.9.10/cohors-aarch64-apple-darwin.tar.xz"
-      sha256 "664df5596e96deefc3bce7296e07a47e0a66b6737ccba4e3548328c41af0df52"
+      url "https://github.com/rushirb2001/cohors/releases/download/v0.9.11/cohors-aarch64-apple-darwin.tar.xz"
+      sha256 "1a50141dac3dd5612cf974d9e372b3ecf938ca1b21105f1971cec12c41b1ec80"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/rushirb2001/cohors/releases/download/v0.9.10/cohors-x86_64-apple-darwin.tar.xz"
-      sha256 "97e8e4a73a1224db88d7ed37db93714b334790ed891b49e465523c50ae36b7a7"
+      url "https://github.com/rushirb2001/cohors/releases/download/v0.9.11/cohors-x86_64-apple-darwin.tar.xz"
+      sha256 "b9ffc9b4788b2dbf07559c3deaf12c4f9c421fc5ff112e424ddd0567c87dd39a"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/rushirb2001/cohors/releases/download/v0.9.10/cohors-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "bee365fdbae9869c2172934fc4b5a11949527155330966cfd0b3ec89fd2447db"
+      url "https://github.com/rushirb2001/cohors/releases/download/v0.9.11/cohors-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "9d5030039966f198b1543d88cdefe8645c563cad3e003bb2bb1b7d163a5752fb"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/rushirb2001/cohors/releases/download/v0.9.10/cohors-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "dc924a10427d60a449259ef8ccf34a52618cf99217dae6c2b523e6b6f6f2ab0e"
+      url "https://github.com/rushirb2001/cohors/releases/download/v0.9.11/cohors-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "17c8e543f54520c13622fee8be242763343e8e282dcf80e59b692e80366ebfe2"
     end
   end
   license "MIT"
